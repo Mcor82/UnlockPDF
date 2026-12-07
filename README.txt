@@ -1,4 +1,4 @@
-PDF UNLOCKER - WEB VERSION (Viking Fire Protection Inc.)
+PDF UNLOCKER - WEB VERSION 
 Files: app.py, unlocker_core.py, requirements.txt, .streamlit/config.toml
 Follow the steps in the chat; the short version is:
  1. GitHub: new PRIVATE repository, upload all of these files (keep the .streamlit folder).

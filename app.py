@@ -28,7 +28,8 @@ st.markdown('<p class="viking-sub">Removes the locks that block markups on tende
 
 
 # ---------------------------------------------------------------------------
-# Password gate (second layer on top of the app's private-sharing setting)
+# Optional password gate: only active if an APP_PASSWORD secret exists.
+# With no secret, access is controlled only by the app's Sharing setting.
 # ---------------------------------------------------------------------------
 def require_password():
     try:
@@ -36,8 +37,7 @@ def require_password():
     except Exception:
         expected = ""
     if not expected:
-        st.error("This app is not configured: add APP_PASSWORD under App settings > Secrets.")
-        st.stop()
+        return  # no password configured: go straight to the app
     if st.session_state.get("auth_ok"):
         return
     pw = st.text_input("Password", type="password")

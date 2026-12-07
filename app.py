@@ -1,5 +1,5 @@
 """
-PDF Unlocker - web version - Viking Fire Protection Inc.
+PDF Unlocker - web version
 Upload tender PDFs, get back copies that accept markups.
 """
 import hmac
@@ -18,7 +18,7 @@ st.markdown(
       .viking-title {{ color:{BLUE}; font-weight:800; letter-spacing:.18em; font-size:.85rem; margin-bottom:0; }}
       .viking-sub   {{ color:gray; margin-top:0; }}
     </style>
-    <p class="viking-title">VIKING FIRE PROTECTION INC.</p>
+    <p class="viking-title">Martin's Tools</p>
     """,
     unsafe_allow_html=True,
 )
